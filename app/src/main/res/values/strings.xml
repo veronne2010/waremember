@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Waremember</string>
+
+    <!-- Canali di notifica -->
+    <string name="channel_prompts_name">Proposte di promemoria</string>
+    <string name="channel_prompts_desc">Chiede se aggiungere come promemoria i messaggi ricevuti</string>
+    <string name="channel_reminders_name">Promemoria</string>
+    <string name="channel_reminders_desc">Notifiche dei promemoria alla scadenza</string>
+    <string name="channel_confirmations_name">Conferme</string>
+    <string name="channel_confirmations_desc">Conferma silenziosa quando un promemoria viene impostato</string>
+
+    <!-- Proposta -->
+    <string name="prompt_title">%1$s ha scritto questo messaggio</string>
+    <string name="prompt_title_conversation">%1$s in «%2$s» ha scritto questo messaggio</string>
+    <string name="prompt_text">«%1$s» — Vuoi aggiungerlo come promemoria?</string>
+    <string name="prompt_big_text">«%1$s»\n\nPromemoria proposto: %2$s (%3$s)\n\nVuoi aggiungerlo come promemoria?</string>
+    <string name="prompt_action_yes">Sì</string>
+    <string name="prompt_action_no">No</string>
+
+    <!-- Conferma -->
+    <string name="confirm_title">Promemoria impostato: %1$s</string>
+    <string name="confirm_text">%1$s: «%2$s»</string>
+    <string name="confirm_big_text">%1$s: «%2$s»</string>
+
+    <!-- Promemoria alla scadenza -->
+    <string name="reminder_title">Promemoria: %1$s</string>
+    <string name="reminder_text">«%1$s»</string>
+    <string name="reminder_big_text">«%1$s»\n\n%2$s</string>
+    <string name="reminder_action_done">Fatto</string>
+    <string name="reminder_action_snooze">Rimanda 10 min</string>
+</resources>
