@@ -49,6 +49,9 @@ object PromptCoordinator {
             it.signature == incoming.signature && nowMs - it.createdAt in 0..DEDUPE_WINDOW_MS
         }
         if (alreadyPending) return false
+        if (recentSignatures.size > 256) {
+            recentSignatures.entries.removeAll { nowMs - it.value > DEDUPE_WINDOW_MS }
+        }
         recentSignatures[incoming.signature] = nowMs
 
         val settings = SettingsStore.get(app)
